@@ -12,7 +12,7 @@ Open to Senior iOS, AI Engineer, and AI Forward Deployed Engineer roles — San 
 
 ## Highlights
 
-- **Vehicle Value Tracker** — Built end to end in the Ford Credit iOS app (Swift, SwiftUI, MVVM): estimated trade-in value, payoff balance, and equity, plus condition-based estimates and dealer callback requests. Added a repository layer over GraphQL value, appraisal, save, and dealer-lead operations, per-VIN on-device estimate caching with a 7-day expiry, and feature flags for dealer features.
+- **Vehicle Value Tracker** — Built end to end in the Ford Credit iOS app with Swift and SwiftUI, helping customers understand their vehicle's value and equity and connect with dealers.
 
 - **AI code-review agent** — Internal agent on Google ADK and Vertex AI with custom RAG tooling (diff and file fetch, standards retrieval, PR comments) for iOS and Android reviews. Built because PRs sat 3–4 days and feedback was inconsistent across platforms; about 15 engineers use it.
 
