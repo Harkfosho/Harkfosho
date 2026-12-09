@@ -20,6 +20,20 @@ Open to Senior iOS, AI Engineer, and AI Forward Deployed Engineer roles — San 
 
 - **EV charging programs** — Sole full-stack engineer on the CARB EV compliance registration portal (Angular front end). Separately built 6 production microservices for the Smart Grid EV charging program. Helped the Pay Platform and Smart Grid EV teams migrate from on-prem Pivotal Cloud Foundry to GCP.
 
+## Projects
+
+Personal projects, newest first.
+
+- **[Hindsight](https://harkirat.dev/work/hindsight/)** ([code](https://github.com/Harkfosho/hindsight)): A private "ask your notes" iOS and Android app. It answers questions about your notes and journal with on-device AI (Apple's on-device model on iOS, Gemini Nano on Android) and cites the entries it used, built on a shared Kotlin Multiplatform core with native SwiftUI and Jetpack Compose UIs.
+
+- **[Coastwatch](https://harkirat.dev/work/coastwatch/)** ([code](https://github.com/Harkfosho/coastwatch)): An offline-first iOS app for San Diego beach conditions and nearby earthquakes. It scores every hour of the day for a beach trip and works with widgets, a Live Activity and Siri.
+
+- **Core Context**: An enterprise RAG knowledge platform with multi-source ingest, permission-aware retrieval, cited answers and an evaluation suite.
+
+## Writing
+
+- [Offline-first caching with per-key expiry in a SwiftUI app](https://harkirat.dev/writing/offline-first-caching-swiftui/) (Dec 9, 2026)
+
 ## Tech
 
 **iOS:** Swift, SwiftUI, MVVM, GraphQL  
