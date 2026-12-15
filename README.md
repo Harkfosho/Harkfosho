@@ -24,9 +24,9 @@ Open to Senior iOS, AI Engineer, and AI Forward Deployed Engineer roles — San 
 
 Personal projects, newest first.
 
-- **[Hindsight](https://harkirat.dev/work/hindsight/)** ([code](https://github.com/Harkfosho/hindsight)): A private "ask your notes" iOS and Android app. It answers questions about your notes and journal with on-device AI (Apple's on-device model on iOS, Gemini Nano on Android) and cites the entries it used, built on a shared Kotlin Multiplatform core with native SwiftUI and Jetpack Compose UIs.
+- **[Hindsight](https://harkirat.dev/work/hindsight/)** ([code](https://github.com/Harkfosho/hindsight) · [App Store](https://apps.apple.com/us/app/hindsightnotesai/id6846373858)): **Live on the App Store (iOS).** A private "ask your notes" iOS and Android app. It answers questions about your notes and journal with on-device AI (Apple's on-device model on iOS, Gemini Nano on Android) and cites the entries it used, built on a shared Kotlin Multiplatform core with native SwiftUI and Jetpack Compose UIs.
 
-- **[Coastwatch](https://harkirat.dev/work/coastwatch/)** ([code](https://github.com/Harkfosho/coastwatch)): An offline-first iOS app for San Diego beach conditions and nearby earthquakes. It scores every hour of the day for a beach trip and works with widgets, a Live Activity and Siri.
+- **[Coastwatch](https://harkirat.dev/work/coastwatch/)** ([code](https://github.com/Harkfosho/coastwatch) · [App Store](https://apps.apple.com/us/app/coastwatch/id6846633405)): **Live on the App Store.** An offline-first iOS app for San Diego beach conditions and nearby earthquakes. It scores every hour of the day for a beach trip and works with widgets, a Live Activity and Siri.
 
 - **Core Context**: An enterprise RAG knowledge platform with multi-source ingest, permission-aware retrieval, cited answers and an evaluation suite.
 
